@@ -1,0 +1,58 @@
+{
+    "actorSpecification": 1,
+    "fields": {},
+    "views": {
+        "overview": {
+            "title": "Trips",
+            "transformation": {
+                "fields": ["input", "found", "from", "to", "stops", "distance", "minutes", "units", "mode", "route", "from_latitude", "from_longitude", "to_latitude", "to_longitude", "error"]
+            },
+            "display": {
+                "component": "table",
+                "properties": {
+                    "input": { "label": "Trip", "format": "text" },
+                    "found": { "label": "Measured", "format": "boolean" },
+                    "from": { "label": "From", "format": "text" },
+                    "to": { "label": "To", "format": "text" },
+                    "stops": { "label": "Stops", "format": "number" },
+                    "distance": { "label": "Distance", "format": "number" },
+                    "minutes": { "label": "Minutes", "format": "number" },
+                    "units": { "label": "Units", "format": "text" },
+                    "mode": { "label": "Mode", "format": "text" },
+                    "route": { "label": "Route", "format": "text" },
+                    "from_latitude": { "label": "From latitude", "format": "number" },
+                    "from_longitude": { "label": "From longitude", "format": "number" },
+                    "to_latitude": { "label": "To latitude", "format": "number" },
+                    "to_longitude": { "label": "To longitude", "format": "number" },
+                    "error": { "label": "Error", "format": "text" }
+                }
+            }
+        },
+        "legs": {
+            "title": "Legs",
+            "transformation": {
+                "fields": ["input", "found", "leg", "from", "to", "distance", "minutes", "units", "mode", "route", "from_latitude", "from_longitude", "to_latitude", "to_longitude", "error"]
+            },
+            "display": {
+                "component": "table",
+                "properties": {
+                    "input": { "label": "Trip", "format": "text" },
+                    "found": { "label": "Measured", "format": "boolean" },
+                    "leg": { "label": "Leg", "format": "number" },
+                    "from": { "label": "From", "format": "text" },
+                    "to": { "label": "To", "format": "text" },
+                    "distance": { "label": "Distance", "format": "number" },
+                    "minutes": { "label": "Minutes", "format": "number" },
+                    "units": { "label": "Units", "format": "text" },
+                    "mode": { "label": "Mode", "format": "text" },
+                    "route": { "label": "Route", "format": "text" },
+                    "from_latitude": { "label": "From latitude", "format": "number" },
+                    "from_longitude": { "label": "From longitude", "format": "number" },
+                    "to_latitude": { "label": "To latitude", "format": "number" },
+                    "to_longitude": { "label": "To longitude", "format": "number" },
+                    "error": { "label": "Error", "format": "text" }
+                }
+            }
+        }
+    }
+}

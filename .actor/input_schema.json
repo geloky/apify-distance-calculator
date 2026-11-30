@@ -1,0 +1,52 @@
+{
+    "title": "Distance Calculator",
+    "description": "Paste your trips, one per line: where from and where to, apart by |. Get the distance and travel time of each.",
+    "type": "object",
+    "schemaVersion": 1,
+    "properties": {
+        "trips": {
+            "title": "Trips",
+            "type": "array",
+            "description": "One trip per line: where from | where to. Each end is an address, like 233 S Wacker Dr, Chicago, IL, or a point written latitude,longitude, like 41.8789,-87.6359. Add more places with more | for a route through them in that order, up to 25. Two columns pasted from a spreadsheet work too.",
+            "editor": "stringList",
+            "prefill": ["233 S Wacker Dr, Chicago, IL 60606 | 875 N Michigan Ave, Chicago, IL 60611", "40.7484,-73.9857 | 40.7580,-73.9855 | 40.7061,-73.9969"]
+        },
+        "travelMode": {
+            "title": "Travel mode",
+            "type": "string",
+            "description": "By car, by truck, on foot, or in a straight line (as the crow flies, with no travel time).",
+            "editor": "select",
+            "enum": ["car", "truck", "walk", "straight"],
+            "enumTitles": ["Car", "Truck", "Walking", "Straight line"],
+            "default": "car"
+        },
+        "route": {
+            "title": "Route",
+            "type": "string",
+            "description": "The fastest route, or the shortest one. Not used for a straight line.",
+            "editor": "select",
+            "enum": ["fastest", "shortest"],
+            "enumTitles": ["Fastest", "Shortest"],
+            "default": "fastest"
+        },
+        "units": {
+            "title": "Units",
+            "type": "string",
+            "description": "Miles or kilometers, for the distances.",
+            "editor": "select",
+            "enum": ["mi", "km"],
+            "enumTitles": ["Miles", "Kilometers"],
+            "default": "mi"
+        },
+        "rows": {
+            "title": "Rows",
+            "type": "string",
+            "description": "One row per trip: its distance and time in all, with each leg of a route listed in it. One row per leg suits routes through several stops in a spreadsheet.",
+            "editor": "select",
+            "enum": ["trip", "leg"],
+            "enumTitles": ["One row per trip", "One row per leg"],
+            "default": "trip"
+        }
+    },
+    "required": ["trips"]
+}

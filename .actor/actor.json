@@ -1,0 +1,16 @@
+{
+    "actorSpecification": 1,
+    "name": "distance-calculator",
+    "title": "Distance Calculator",
+    "description": "Driving distance and travel time for a list of trips between addresses or coordinates, worldwide. Add stops for a route through them. By car, truck, on foot or in a straight line, in miles or km. $1.25 per 1,000 lookups.",
+    "version": "1.0",
+    "buildTag": "latest",
+    "minMemoryMbytes": 256,
+    "maxMemoryMbytes": 1024,
+    "input": "./input_schema.json",
+    "storages": {
+        "dataset": "./dataset_schema.json"
+    },
+    "output": "./output_schema.json",
+    "dockerfile": "./Dockerfile"
+}

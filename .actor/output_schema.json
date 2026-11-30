@@ -1,0 +1,19 @@
+{
+    "actorOutputSchemaVersion": 1,
+    "title": "Distance Calculator results",
+    "description": "The distance and travel time of each trip, in the order given.",
+    "properties": {
+        "results": {
+            "type": "string",
+            "title": "Trips",
+            "description": "With one row per trip: from, to, the distance and the minutes in all.",
+            "template": "{{links.apiDefaultDatasetUrl}}/items?view=overview"
+        },
+        "legs": {
+            "type": "string",
+            "title": "Legs",
+            "description": "With one row per leg: each leg of a route through several stops.",
+            "template": "{{links.apiDefaultDatasetUrl}}/items?view=legs"
+        }
+    }
+}
