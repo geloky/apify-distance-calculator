@@ -103,6 +103,8 @@ trips.
 - Distances and travel times for a whole Excel or CSV file: [geloky.com/distance](https://geloky.com/distance/).
 - The nearest store or office for every customer: [geloky.com/distance/nearest-location](https://geloky.com/distance/nearest-location).
 - The Geloky API and MCP server for your own code and AI assistants: [geloky.com/help-api](https://geloky.com/help-api).
-- Geloky's other Actors: [Batch Geocoder](https://apify.com/geloky/batch-geocoder) and
+- Geloky's other Actors: [Batch Geocoder](https://apify.com/geloky/batch-geocoder),
+  [Distance Matrix](https://apify.com/geloky/distance-matrix),
+  [Nearest Location Finder](https://apify.com/geloky/nearest-location-finder) and
   [ZIP Codes Within Radius](https://apify.com/geloky/zip-codes-within-radius).
 - Questions or a problem: [hello@geloky.com](mailto:hello@geloky.com).
